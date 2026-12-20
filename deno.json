@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "checkJs": true,
+    "strict": true
+  },
+  "imports": {
+    "@std/streams": "jsr:@std/streams@1.2.0"
+  }
+}
